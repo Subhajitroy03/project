@@ -1,19 +1,19 @@
 #include<stdio.h>
 int main(void){
 	int a,flag=1;
-	printf("enter a number:");
+	printf("Enter a number:");
 	scanf("%d",&a);
-	for(int i=2;i<a;i++){
+	for(int i=2;i<a/2;i++){
 		if(a%i==0){
 			flag=0;
 		}
 	}
 	if(flag==0){
-		printf("not a prime number\n");
+		printf("It is not a prime number\n");
 	}
 	else{
-		printf("it is a prime number\n");
+		printf("It is a prime number\n");
 	}
-	
+	printf("Good Night...\n");
 	return 0;
 }
